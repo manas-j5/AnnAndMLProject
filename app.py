@@ -165,11 +165,22 @@ code, pre { font-family: 'JetBrains Mono', monospace !important; }
     border: 1px solid var(--border-light) !important;
     border-radius: 8px !important; color: var(--text-primary) !important;
 }
+.stSelectbox, .stMultiSelect, .stFileUploader, .stTextInput, .stNumberInput {
+    min-width: 0 !important;
+}
 .stSelectbox label, .stMultiSelect label,
 .stNumberInput label, .stTextInput label,
-.stSlider label, .stRadio label, .stCheckbox label {
+.stSlider label, .stRadio label, .stCheckbox label,
+.stFileUploader label {
     color: var(--text-secondary) !important; font-size: 0.85rem !important;
-    font-weight: 500 !important;
+    font-weight: 500 !important; white-space: normal !important;
+    word-break: break-word !important;
+}
+.stMultiSelect [data-testid="stTag"], div[data-testid="stTag"] {
+    white-space: normal !important;
+    word-break: break-word !important;
+    overflow-wrap: anywhere !important;
+    max-width: 100% !important;
 }
 .stRadio > div { gap: 0.5rem !important; }
 .stRadio > div > label {
